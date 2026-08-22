@@ -73,7 +73,7 @@ public class Main {
                         library.loadData();
                         break;
                     case 0:
-                        break;
+                        return;
                     default:
                         System.out.println("Invalid option.");
                         break;
@@ -98,7 +98,7 @@ public class Main {
         System.out.println("6. List Members");
         System.out.println("7. Borrow Book");
         System.out.println("8. Return Book");
-        System.out.println("9. Trabsaction History");
+        System.out.println("9. Transaction History");
         System.out.println("10. Save Data");
         System.out.println("11. Load Data");
         System.out.println("0. Exit");
@@ -247,7 +247,7 @@ public class Main {
     }
 
     private static void printBookHeader() {
-        System.out.printf("%-5s %-30s %-25s %-15s %-10s%n", "ID", "TITLE", "AUTHOR", "CATEGORYU", "STATUS");
+        System.out.printf("%-5s %-30s %-35s %-35s %-10s%n", "ID", "TITLE", "AUTHOR", "CATEGORY", "STATUS");
         System.out.println("--------------------------------------------------------------------------------------------------------------------------------------------------------");
     }
 
