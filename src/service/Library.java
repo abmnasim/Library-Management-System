@@ -69,6 +69,10 @@ public class Library {
     public List<Book> getBooks() {
         return bookService.getAllBooks();
     }
+    
+    public List<Book> searchByTitle(String title) {
+        return bookService.searchByTitle(title);
+    }
 
     public List<Book> searchByAuthor(String author) {
         return bookService.searchByAuthor(author);
@@ -78,7 +82,7 @@ public class Library {
         return bookService.searchByCategory(category);
     }
 
-    public List<Book> getAvailableBiiks() {
+    public List<Book> getAvailableBooks() {
         return bookService.getAvailableBooks();
     }
 
