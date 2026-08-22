@@ -1,5 +1,7 @@
 package src.exception;
 
-public class BottowLimitExceedException {
-    
+public class BottowLimitExceedException extends Exception {
+     public BottowLimitExceedException(String message) {
+        super(message);
+    }
 }
