@@ -39,7 +39,7 @@ public class Book {
         return category;
     }
 
-    public BookStatus getStaatus() {
+    public BookStatus getStatus() {
         return status;
     }
 
